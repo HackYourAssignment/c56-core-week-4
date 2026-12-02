@@ -34,6 +34,15 @@ export function getTransactionsByCategory(category) {
   }
   return result;
 }
+export function getTransactionsByDateRange(startDate, endDate) {
+  const result = [];
+  for (const transaction of transactions) {
+    if (transaction.date >= startDate && transaction.date <= endDate) {
+      result.push(transaction);
+    }
+  }
+  return result;
+}
 export function getLargestExpense() {
   let largest = null;
   for (const transaction of transactions) {
