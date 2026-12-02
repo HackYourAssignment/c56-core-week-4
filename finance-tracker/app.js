@@ -29,3 +29,22 @@ getLargestExpense();
 printAllTransactions(transactions);
 findByDateRange({ startDate: '2025-02-13', endDate: '2025-02-20' });
 removeTransactionById(11);
+
+
+export function findHighestScore(scores) {
+  if (scores.length === 0) {
+    return 0;
+  }
+
+  let highest = scores[0];
+
+  for (let i = 0; i < scores.length; i++) {
+    if (scores[i] > highest) {
+      highest = scores[i];
+    }
+  }
+
+  return highest;
+}
+
+console.log(findHighestScore([12, 45, 7, 1001, 30]));
