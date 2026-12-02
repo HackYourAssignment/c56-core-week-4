@@ -1,24 +1,14 @@
 {
-  "name": "c56-core-week-4",
+  "name": "finance-tracker",
   "version": "1.0.0",
-  "description": "The week 4 assignment for the HackYourFuture Core program can be found at the following link: https://hub.hackyourfuture.nl/core-program-week-4-assignment",
-  "main": "finance-tracker/app.js",
+  "description": "Command-line personal finance tracker for income and expenses",
+  "type": "module",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node finance-tracker/app.js"
+    "start": "node app.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/jad-jal9-lab/c56-core-week-4.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/jad-jal9-lab/c56-core-week-4/issues"
-  },
-  "homepage": "https://github.com/jad-jal9-lab/c56-core-week-4#readme",
   "dependencies": {
     "chalk": "^4.1.2"
   },
